@@ -8,8 +8,11 @@
 **零依赖的供应链体检工具。** 读取项目真正锁定的依赖，产出 CycloneDX / SPDX
 SBOM，判断"这个能不能发货"，并对比两份 SBOM，让 PR 能因为降级或许可证变更而失败。
 
+> **PyPI 上还没有发布。** 下面的命令直接从 git 装 `v1` 标签；PyPI 名字已占位，
+> 现在 `pip install sbomkit` 会 404。
+
 ```bash
-pip install sbomkit
+pip install "sbomkit @ git+https://github.com/xuange-hu/sbomkit@v1"
 sbomkit scan .
 ```
 

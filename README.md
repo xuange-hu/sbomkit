@@ -11,8 +11,12 @@ actually pins, turns it into a CycloneDX or SPDX SBOM, decides whether you are
 allowed to ship it, and diffs two SBOMs so a pull request can fail on a
 downgrade or a license change.
 
+> **Not on PyPI yet.** The commands below install the `v1` tag straight from
+> git; the name on PyPI is reserved but nothing is published there. `pip
+> install sbomkit` would 404 today.
+
 ```bash
-pip install sbomkit        # no third-party packages
+pip install "sbomkit @ git+https://github.com/xuange-hu/sbomkit@v1"  # no third-party packages
 sbomkit scan .
 ```
 
@@ -94,7 +98,7 @@ trusting it. When a license cannot be determined the answer is `unknown`, not
 ## Quick start
 
 ```bash
-pip install sbomkit
+pip install "sbomkit @ git+https://github.com/xuange-hu/sbomkit@v1"
 sbomkit scan .
 sbomkit sbom . -o bom.json          # CycloneDX 1.6
 sbomkit rules                        # the 17 rules
