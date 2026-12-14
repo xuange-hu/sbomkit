@@ -1,4 +1,5 @@
 # sbomkit
+[![ci](https://github.com/xuange-hu/sbomkit/actions/workflows/ci.yml/badge.svg)](https://github.com/xuange-hu/sbomkit/actions/workflows/ci.yml)
 
 [![tests](https://img.shields.io/badge/tests-344-brightgreen)](https://github.com/xuange-hu/sbomkit/actions/workflows/ci.yml)
 [![python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/downloads/)
