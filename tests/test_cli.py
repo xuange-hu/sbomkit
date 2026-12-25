@@ -222,3 +222,9 @@ def test_render_scan_on_empty_result(capsys):
 
     text = cli.render_scan(ScanResult(root="."))
     assert "no findings" in text
+
+
+def test_sbom_missing_path_exits_two(capsys, tmp_path):
+    rc = cli.main(["sbom", str(tmp_path / "missing")])
+    assert rc == 2
+    assert "no such path" in capsys.readouterr().err

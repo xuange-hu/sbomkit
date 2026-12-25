@@ -159,7 +159,7 @@ sbomkit sbom . -o candidate.json
 sbomkit diff baseline.json candidate.json --fail-on high
 ```
 
-Exit codes: `0` clean, `1` something at or above `--fail-on`, `2` bad input.
+Exit codes: `0` clean, `1` something at or above `--fail-on`, `2` bad or missing input.
 `sbomkit scan --fail-on high` behaves the same way for the rule set, and
 `--sarif` uploads to GitHub code scanning:
 

@@ -147,6 +147,9 @@ def cmd_sbom(args: argparse.Namespace) -> int:
         include_dev=not args.no_dev,
         ignore=set(args.ignore or []),
     )
+    if not os.path.exists(args.path):
+        print(f"sbomkit: no such path: {args.path}", file=sys.stderr)
+        return 2
     result = scan_path(args.path, options)
     if args.format == "spdx":
         payload = sbommod.spdx_tagvalue(result, args.name)
