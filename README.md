@@ -1,7 +1,7 @@
 # sbomkit
 [![ci](https://github.com/xuange-hu/sbomkit/actions/workflows/ci.yml/badge.svg)](https://github.com/xuange-hu/sbomkit/actions/workflows/ci.yml)
 
-[![tests](https://img.shields.io/badge/tests-344-brightgreen)](https://github.com/xuange-hu/sbomkit/actions/workflows/ci.yml)
+[![tests](https://img.shields.io/badge/tests-345-brightgreen)](https://github.com/xuange-hu/sbomkit/actions/workflows/ci.yml)
 [![python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/downloads/)
 [![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](pyproject.toml)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
