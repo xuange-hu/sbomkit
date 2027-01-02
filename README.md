@@ -6,10 +6,8 @@
 [![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](pyproject.toml)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-**Zero-dependency supply-chain vet for lockfiles.** Reads what your project
-actually pins, turns it into a CycloneDX or SPDX SBOM, decides whether you are
-allowed to ship it, and diffs two SBOMs so a pull request can fail on a
-downgrade or a license change.
+**30-second pitch (copy-paste)**
+Zero-dependency supply-chain vet for lockfiles. Reads what your project actually pins, turns it into a CycloneDX or SPDX SBOM, decides whether you are allowed to ship it, and diffs two SBOMs so a pull request can fail on a downgrade or a license change.
 
 > **Not on PyPI yet.** The commands below install the `v1` tag straight from
 > git; the name on PyPI is reserved but nothing is published there. `pip
